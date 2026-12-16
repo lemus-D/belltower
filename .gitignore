@@ -12,9 +12,6 @@
 !colmap/**/stats.json
 !colmap/**/results.json
 !docs/images/*
-!report/pdf/hw6_notebook_revised.ipynb
-!report/pdf/PartA_COLMAP.pdf
-!report/pdf/HW6_NeRF.pdf
 
 # Assignment handout (not ours to publish)
 COMP577_HW3_COLMAP_NeRF.pdf
@@ -33,7 +30,7 @@ splat/colmap/
 splat/results/
 web/raw*/
 web/clean*/
-report/_archive/
+report/
 final/clean_mesh_work/cmp_out/
 final/clean_mesh_work/adv/
 __pycache__/

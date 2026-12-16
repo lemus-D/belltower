@@ -43,11 +43,11 @@ All three register every image, but the top-down camera plots show they don't ag
 
 ![Camera positions per config](docs/images/colmap_cameras_topdown.png)
 
-Full table: [`colmap/results.md`](colmap/results.md). Write-up: [`report/pdf/PartA_COLMAP.pdf`](report/pdf/PartA_COLMAP.pdf).
+Full table: [`colmap/results.md`](colmap/results.md).
 
 ## 3. NeRF (Nerfstudio Nerfacto)
 
-[`prep_nerf_inputs.py`](prep_nerf_inputs.py) converts each COLMAP model into Nerfstudio `transforms.json` (OpenGL axes, normalised using the training cameras only). The Colab code is in [`colab/`](colab/) and the notebook with outputs is [`report/pdf/hw6_notebook_revised.ipynb`](report/pdf/hw6_notebook_revised.ipynb).
+[`prep_nerf_inputs.py`](prep_nerf_inputs.py) converts each COLMAP model into Nerfstudio `transforms.json` (OpenGL axes, normalised using the training cameras only). The Colab code is in [`colab/`](colab/).
 
 **Comparing the three COLMAP models.** Each model has 257 training and 37 test views and is trained for 10k steps with 4,096 rays per batch. Camera optimisation and the appearance embedding are off.
 
@@ -64,8 +64,6 @@ c1 wins on every metric. The losses track the misregistration: the biggest drops
 **Choosing training views (K = 30 of N = 257).** We wrote a selection algorithm that maximises coverage of the sparse 3D points and multi-view overlap while keeping the azimuth gaps small. On coverage it beats random selection: 54.6 % vs 42.7 % of points seen. On novel views both K-models are in the sparse-view failure regime (13.10 vs 13.05 dB, against 25.21 dB for Full N), so which 30 images you pick barely matters there.
 
 <p align="center"><img src="docs/images/nerf_view_selection.png" alt="Full N vs Random K vs Algorithm K novel views" width="600"></p>
-
-Write-up: [`report/pdf/HW6_NeRF.pdf`](report/pdf/HW6_NeRF.pdf).
 
 ## 4. Full reconstruction: 878 frames + outside photos
 
@@ -128,7 +126,6 @@ recon/                    combined 878-frame + photo reconstruction, dense + mes
 splat/                    gsplat data prep, training, rendering
 web/scripts/              outside-photo collection and cleaning
 final/clean_mesh_work/    mesh cleanup scripts and reviews (v2-v5)
-report/pdf/               write-ups and the NeRF notebook
 docs/images/              figures used in this README
 ```
 
