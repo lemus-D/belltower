@@ -4,6 +4,8 @@
 
 The project began as COMP 577 Homework 3 (COLMAP + NeRF) and was then extended into a full reconstruction of the whole tower.
 
+**Download the models:** the splat, meshes, dense point cloud and orbit video are attached to the [v1.0 release](https://github.com/lemus-D/belltower/releases/tag/v1.0).
+
 <p align="center">
   <img src="docs/images/splat_orbit.gif" alt="360° orbit rendered from the Gaussian splat" height="420">
   &nbsp;&nbsp;
@@ -130,7 +132,9 @@ report/pdf/               write-ups and the NeRF notebook
 docs/images/              figures used in this README
 ```
 
-**Not included** (about 136 GB): the source videos, extracted frames, COLMAP databases, depth maps, checkpoints, and the `.ply` models (splat 281 MB, MVS mesh 169 MB, dense cloud 903 MB, clean mesh 36–64 MB). Outside photos aren't included either: several came from web image search and their licences are unknown.
+**Models:** the `.ply` files (splat 281 MB, MVS mesh 169 MB, dense cloud 903 MB, clean meshes 36–64 MB) and the orbit video are too big for git, so they're attached to the [v1.0 release](https://github.com/lemus-D/belltower/releases/tag/v1.0) instead.
+
+**Not included** (about 136 GB): the source videos, extracted frames, COLMAP databases, depth maps and checkpoints. Outside photos aren't included either: several came from web image search and their licences are unknown.
 
 ## Tools
 
