@@ -1,0 +1,25 @@
+{
+  "extraction_s": 45.79454565048218,
+  "matching_s": 834.984025478363,
+  "mapping_s": 1805.0078642368317,
+  "note": "copied from colmap/exhaustive (identical settings)",
+  "label": "SIFT (GPU) + exhaustive",
+  "keypoints_total": 3259037,
+  "keypoints_per_image": 11085,
+  "pairs_tried": 43071,
+  "pairs_verified": 28777,
+  "verified_inlier_matches": 3613036,
+  "models": {
+    "0": {
+      "cameras": 1,
+      "images": 294,
+      "registered_images": 294,
+      "points3D": 157949,
+      "observations": 947859,
+      "mean_track_length": 6.001045,
+      "mean_obs_per_image": 3224.010204,
+      "mean_reproj_error_px": 0.601513,
+      "camera": "SIMPLE_RADIAL 1080 1920 1699.7120177190789 540 960 0.033503437240096273"
+    }
+  }
+}

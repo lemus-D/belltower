@@ -1,0 +1,39 @@
+# Whitelist: the project folder is ~136 GB of video, frames, COLMAP databases,
+# depth maps, checkpoints and meshes. Only code, notes, results tables and the
+# README images are tracked.
+*
+!*/
+!.gitignore
+!*.py
+!*.sh
+!*.md
+!*.ini
+!*.cfg
+!colmap/**/stats.json
+!colmap/**/results.json
+!docs/images/*
+!report/pdf/hw6_notebook_revised.ipynb
+!report/pdf/PartA_COLMAP.pdf
+!report/pdf/HW6_NeRF.pdf
+
+# Assignment handout (not ours to publish)
+COMP577_HW3_COLMAP_NeRF.pdf
+
+# Heavy data folders (skipped entirely so git doesn't walk them)
+dataset/
+nerf_inputs/
+upload_parts/
+recon/images/
+recon/dense*/
+recon/sparse*/
+recon/stage*/
+splat/data/
+splat/frames/
+splat/colmap/
+splat/results/
+web/raw*/
+web/clean*/
+report/_archive/
+final/clean_mesh_work/cmp_out/
+final/clean_mesh_work/adv/
+__pycache__/

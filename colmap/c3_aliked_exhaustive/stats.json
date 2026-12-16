@@ -1,0 +1,24 @@
+{
+  "label": "ALIKED (learned, CPU) + exhaustive",
+  "extraction_s": 606.4512495994568,
+  "matching_s": 615.2201910018921,
+  "keypoints_total": 1203419,
+  "keypoints_per_image": 4093,
+  "pairs_tried": 43071,
+  "pairs_verified": 18746,
+  "verified_inlier_matches": 5228763,
+  "mapping_s": 1262.4191672801971,
+  "models": {
+    "0": {
+      "cameras": 1,
+      "images": 294,
+      "registered_images": 294,
+      "points3D": 76042,
+      "observations": 699121,
+      "mean_track_length": 9.19388,
+      "mean_obs_per_image": 2377.962585,
+      "mean_reproj_error_px": 0.666831,
+      "camera": "SIMPLE_RADIAL 1080 1920 1700.3247708365725 540 960 0.038767908600494387"
+    }
+  }
+}

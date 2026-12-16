@@ -1,0 +1,77 @@
+{
+  "images": 294,
+  "image_size": "1080x1920",
+  "camera_prior": "1497.6,540.0,960.0,0",
+  "runs": {
+    "exhaustive": {
+      "matching_s": 834.984025478363,
+      "keypoints_total": 3259037,
+      "images_with_keypoints": 294,
+      "keypoints_per_image": 11085,
+      "pairs_matched": 41388,
+      "pairs_verified": 28777,
+      "verified_inlier_matches": 3613036,
+      "mapping_s": 1805.0078642368317,
+      "models": {
+        "0": {
+          "cameras": 1,
+          "images": 294,
+          "registered_images": 294,
+          "points3D": 157949,
+          "observations": 947859,
+          "mean_track_length": 6.001045,
+          "mean_obs_per_image": 3224.010204,
+          "mean_reproj_error_px": 0.601513,
+          "camera": "SIMPLE_RADIAL 1080 1920 1699.7120177190789 540 960 0.033503437240096273"
+        }
+      }
+    },
+    "sequential": {
+      "matching_s": 710.8663303852081,
+      "keypoints_total": 3259037,
+      "images_with_keypoints": 294,
+      "keypoints_per_image": 11085,
+      "pairs_matched": 3283,
+      "pairs_verified": 3017,
+      "verified_inlier_matches": 1539343,
+      "mapping_s": 1364.2675287723541,
+      "models": {
+        "0": {
+          "cameras": 1,
+          "images": 294,
+          "registered_images": 294,
+          "points3D": 138389,
+          "observations": 771546,
+          "mean_track_length": 5.575197,
+          "mean_obs_per_image": 2624.306122,
+          "mean_reproj_error_px": 0.538556,
+          "camera": "SIMPLE_RADIAL 1080 1920 1698.7769636900268 540 960 0.03242645956761344"
+        }
+      }
+    },
+    "vocab_tree": {
+      "matching_s": 661.6323184967041,
+      "keypoints_total": 3259037,
+      "images_with_keypoints": 294,
+      "keypoints_per_image": 11085,
+      "pairs_matched": 9288,
+      "pairs_verified": 9155,
+      "verified_inlier_matches": 2699268,
+      "mapping_s": 1430.6856307983398,
+      "models": {
+        "0": {
+          "cameras": 1,
+          "images": 294,
+          "registered_images": 294,
+          "points3D": 155761,
+          "observations": 903103,
+          "mean_track_length": 5.798005,
+          "mean_obs_per_image": 3071.778912,
+          "mean_reproj_error_px": 0.579324,
+          "camera": "SIMPLE_RADIAL 1080 1920 1698.1595986803379 540 960 0.03206198632077939"
+        }
+      }
+    }
+  },
+  "feature_extraction_s": 45.79454565048218
+}

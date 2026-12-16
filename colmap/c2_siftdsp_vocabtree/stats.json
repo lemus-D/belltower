@@ -1,0 +1,24 @@
+{
+  "label": "SIFT + affine shape + DSP (CPU) + vocab tree",
+  "extraction_s": 646.8804907798767,
+  "matching_s": 583.0364527702332,
+  "keypoints_total": 3106186,
+  "keypoints_per_image": 10565,
+  "pairs_tried": 9595,
+  "pairs_verified": 9450,
+  "verified_inlier_matches": 3339842,
+  "mapping_s": 1630.7287192344666,
+  "models": {
+    "0": {
+      "cameras": 1,
+      "images": 294,
+      "registered_images": 294,
+      "points3D": 179031,
+      "observations": 1002795,
+      "mean_track_length": 5.601237,
+      "mean_obs_per_image": 3410.867347,
+      "mean_reproj_error_px": 0.659946,
+      "camera": "SIMPLE_RADIAL 1080 1920 1701.4384557783287 540 960 0.032021867223731931"
+    }
+  }
+}
